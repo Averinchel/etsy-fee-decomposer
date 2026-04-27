@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project — local data + secrets
+data/
+output/
+*.csv
+secrets.json
+api_keys.txt
+
+# Coverage / test
+.pytest_cache/
+.coverage
+htmlcov/
